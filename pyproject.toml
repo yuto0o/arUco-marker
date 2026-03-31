@@ -1,0 +1,12 @@
+[project]
+name = "qrcode"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.21",
+    "opencv-contrib-python>=4.5.5",
+]
+[tool.setuptools]
+packages = ["qrcode", "tools"]
